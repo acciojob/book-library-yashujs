@@ -1,1 +1,72 @@
 /*  your css code here. If applicable */
+body {
+  background-color: #f8f8f8;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.book-library {
+  width: 60%;
+  margin: 40px auto;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.book-library h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #000;
+  font-weight: 600;
+}
+
+.book {
+  background-color: #fff;
+  margin: 20px 0;
+  padding: 15px;
+  border: 1px solid #eee;
+  border-radius: 4px;
+}
+
+.book img {
+  width: 200px;
+  height: auto;
+  border-radius: 4px;
+}
+
+.book h3 {
+  font-size: 18px;
+  color: #000;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+.book p {
+  color: #777777;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.price {
+  background-color: #2ecc71;
+  color: white;
+  padding: 8px 0;
+  border-radius: 3px;
+  font-weight: bold;
+  width: 200px;
+  margin: auto;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .book-library {
+    width: 90%;
+  }
+
+  .book img {
+    width: 150px;
+  }
+}
